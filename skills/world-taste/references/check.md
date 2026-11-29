@@ -35,7 +35,7 @@
    - The hook also makes `?cam=hero` start the page on that camera.
    - The script appends `?hud=0`. Hide all UI when that's set.
 
-3. Put 4 to 6 reference images in `refs/` (and credits in `refs/CREDITS.md`).
+3. Put the reference images in `refs/` (2 to 3 per camera, usually 10 to 25) (and credits in `refs/CREDITS.md`).
 
 ## Run
 

@@ -57,7 +57,7 @@ Rules:
 
 ## 2. Get real references
 
-You cannot judge your own render against your own imagination. Collect 4 to 6 real reference images that match the direction:
+You cannot judge your own render against your own imagination. Collect 2 to 3 real reference images for every camera or system you plan (usually 10 to 25 in total), each matching the direction. One general mood board is not enough: every shot needs its own target.
 
 - Real photographs of this kind of place at this time of day (Unsplash, Pexels, Wikimedia Commons).
 - Screenshots from games that nailed this look, for comparison only, never shipped.
@@ -71,7 +71,7 @@ Save them in `refs/` at the project root, and write `refs/CREDITS.md`:
 | coast-01.jpg | https://unsplash.com/photos/... | Name | Unsplash License | sun glint, rock color |
 ```
 
-If you cannot download images in this environment, ask the user to drop 4 to 6 into `refs/` and continue building while you wait. Do not run the visual check without references.
+If you cannot download images in this environment, ask the user to drop 2 to 3 per camera into `refs/` and continue building while you wait. Do not run the visual check without references.
 
 Before building, write 5 to 10 observations from the references in plain words. These become your targets:
 - "Shadows are blue-purple, not grey."
