@@ -1,6 +1,16 @@
 ---
 name: world-taste
-description: Art direction, real references and a browser check for Three.js and WebGPU worlds, so 3D builds look like real places instead of AI slop. Use whenever building, improving or reviewing a 3D scene, browser game world, environment, terrain, landscape, city, level or anything rendered with three.js, react-three-fiber or WebGPU.
+description: >-
+  Art direction, real reference photos and a real-browser visual check for 3D worlds built in three.js,
+  react-three-fiber or WebGPU, so a scene reads as a real place at a real time of day instead of a tech demo. Covers
+  terrain, sky and light, water, grass, trees, props, characters, motion, audio and shipping a recording. Use whenever
+  building, improving or reviewing a 3D scene, browser game world, environment, landscape, city, level, cinematic or
+  diorama. Not for 2D UI, charts or flat illustration.
+license: MIT
+compatibility: Any agent that supports Agent Skills. The browser check needs Node.js and Playwright (Chromium, or an installed Chrome). Recipes are written for current three.js, WebGL2 or WebGPU.
+metadata:
+  author: StarKnightt
+  version: "1.1.0"
 ---
 
 # world-taste
@@ -8,6 +18,8 @@ description: Art direction, real references and a browser check for Three.js and
 You are building a 3D world that a stranger will see for two seconds in a feed. In those two seconds it has to read as a real place with a real time of day, not a tech demo. Everything in this skill serves that.
 
 This skill comes from 20+ shipped browser worlds (coasts, valleys, festivals, islands, cities, rivers, a horse ride, a boat ride) and every mistake made along the way. Follow the process in order. Do not skip steps because the scene "looks fine". It looks fine to you because you wrote it.
+
+`references/gallery.md` (frames in `assets/gallery/`) shows two worlds built with this process, each with the brief that made it, the declare block, the references and what the check caught: a photographic train ride and a handmade paper town. Look at it for the quality bar and the range, never for content to copy.
 
 ## 0. Declare before you build
 

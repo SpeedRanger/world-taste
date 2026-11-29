@@ -1,0 +1,100 @@
+# Gallery: two briefs, two worlds, one process
+
+Read this when: starting a world (after the brief, before the declare block), when the user gives you references,
+or when you need to know what "done" looks like.
+
+`assets/gallery/` holds frames from two worlds built with this skill and shipped in public. Both were made by an agent
+from a single written brief, both download no images, models or sound files, and both went through the browser check
+until the critic ran out of major issues. Under each one: the brief that made it, the declare block the agent wrote,
+the references it collected, and what the check caught.
+
+They show two things:
+
+- **The quality bar.** A world that reads as a real place at a real time of day in the first two seconds.
+- **The range.** A photographic train ride at REALISM 9 and a handmade paper town at REALISM 4 share no palette, no
+  ground and no technique. What stays the same is the process: one direction, real references, one system at a time,
+  a check after each.
+
+They are not a menu. Never move a gallery world's colours, layout or pieces into a different brief. Your direction,
+palette and pieces come from your own brief and your own references.
+
+## 1. From a brief to a world
+
+1. **Read the brief** for the place, the time of day and weather, the one shot people should remember, the scale, the
+   mood words, and anything that must or must not appear.
+2. **Write the declare block** (SKILL.md section 0) and pick a direction from `art-directions.md`. A brief can need a
+   custom direction built from two or three numbered ones; name them, as the train did.
+3. **Collect references** that match each camera or system you will build, not just the general mood. Write down what
+   each one is for.
+4. **Turn the references into targets** in plain words, then build one system at a time and check each against them.
+
+## 2. The Golden Line: `golden-line-*.jpg`
+
+An endless steam train ride through countryside, from golden hour to dusk, with five cinematic cameras.
+[Ride it](https://starknightt.github.io/golden-line/) · [code](https://github.com/StarKnightt/golden-line) ·
+[the full brief, unedited](https://github.com/StarKnightt/golden-line/blob/main/PROMPT.md)
+
+> build an endless cinematic train ride in the browser. everything made in code: train, terrain, trees, water, sky,
+> sound. no image files, no 3d model files. the feeling: a beautiful old passenger train crossing the countryside at
+> golden hour, like the opening shot of a movie. warm low sun, long shadows, haze in the valleys, light flickering
+> through trees.
+
+- **Declare.**
+  - HERO SHOT: backlit locomotive, glowing steam plume, long shadows across wheat, hill layers fading into warm haze.
+  - DIRECTION: custom "golden-hour rail" built from #9 Mountain valley and #3 layered valley mist, moving to #15
+    lakeside evening and then blue hour.
+  - DIALS: REALISM 9 · DENSITY 8 · LIFE 7.
+- **References.** Ten freely licensed photos, one or more per camera: a drone-height side view of a steam train on a
+  curved viaduct, a low trackside shot with backlit steam at sunset, a wide viaduct with the train small in the valley,
+  a vintage carriage interior with sun patches on the seats, a train leaving a stone tunnel portal, valley haze layers
+  from a train, wheat tips in gold haze, lit coach windows at dusk. Each one names what it is for ("shadows on the
+  shaded hillside", "steam with peach-gold edges and a brown-grey core").
+- **Frames.**
+  - `golden-line-drone.jpg`: the hero shot. One low sun behind the plume, long shadows across the wheat, near grass,
+    a train in the middle and hills fading into haze: near, middle, far.
+  - `golden-line-window-seat.jpg`: the interior camera. Warm sun patches on the seats agree with the sun outside.
+  - `golden-line-viaduct.jpg`: scale contrast. The train is small against the bridge and the valley; aerial
+    perspective fades every layer toward the sun.
+  - `golden-line-dusk.jpg`: the same world at blue hour. Lamps on, shadows lifted to blue, no pure black.
+- **The check.** The first critic round found 11 major issues and the second 6. After that the loop was stopped and
+  the build went to its final film, rendered frame by frame from the running build.
+
+## 3. Paper Snow: `paper-snow-*.jpg`
+
+A cozy browser game in a small American town made of paper, the morning after the first snow: roll a snowman, and the
+town wakes up at sunrise. [Play it](https://starknightt.github.io/paper-snow/) ·
+[code](https://github.com/StarKnightt/paper-snow) ·
+[the full brief, unedited](https://github.com/StarKnightt/paper-snow/blob/main/PROMPT.md)
+
+> build a cozy browser game called Paper Snow. ZERO downloaded assets: every model, texture and sound is generated in
+> code. the feeling: the morning after the first snow in a small american town, made entirely of paper. like a
+> handmade papercraft diorama come to life. soft blue-pink winter morning light, warm yellow lit windows, chimney
+> smoke made of curled paper.
+
+- **Declare.**
+  - HERO SHOT: the kid in the red scarf and the dog beside the finished snowman, porch houses with lit windows behind,
+    the paper sun over the hill, long blue shadows, paper flakes in the air.
+  - DIRECTION: #11 Snowy village morning, paper edition (it also weighed #10 Quiet roadside at dawn and #3 Misty pine
+    valley at sunrise).
+  - DIALS: REALISM 4 · DENSITY 6 · LIFE 7.
+- **References.** 25 freely licensed photos in five groups: paper dioramas, paper cut-outs, folded paper houses, paper
+  grain in raking light, and snowy small-town streets in morning light. The targets taken from them included "cut
+  edges are a paler line, never a dark outline" and "a fold is a clear tone step between two flat planes".
+- **Frames.**
+  - `paper-snow-sunrise.jpg`: the hero shot at the end of the game. One low sun, long blue shadows on the snow,
+    warm windows against a cool ground.
+  - `paper-snow-town.jpg`: the wide shot. Near pond, middle snowman, far houses and pines.
+  - `paper-snow-close.jpg`: the close shot. Cut edges, folds and lit windows hold up near the camera.
+- **The check.** Five critic rounds, a fresh critic each time: 7 major issues, then 4, 1, 1 and 0. Round 1 found that
+  it read as low-poly 3D with a white wireframe, that the lit windows did not glow, and that "the dawn has no dawn".
+  Round 2 found the paper grain looked like scratched ice and the sunrise was washed out. The last round: "No major
+  issues... the final held frame is excellent."
+
+## 4. What both have in common
+
+- One sun, and every shadow, glow and fog tint agrees with it.
+- A real time of day you can name from one frame.
+- Near, middle and far in every hero frame.
+- Shadows and darks that carry the sky's colour, never grey or black.
+- References chosen per shot, not per mood, each with a written purpose.
+- A check after every system, with fresh eyes, until the major list is empty.
