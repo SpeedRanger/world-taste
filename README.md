@@ -1,27 +1,16 @@
-<p align="center">
-  <a href="https://starknightt.github.io/golden-line/"><img src="assets/showcase/golden-line.jpg" alt="The Golden Line: a steam train crossing golden fields at sunset, built entirely in three.js code with world-taste" width="100%"></a>
-</p>
+# world-taste
 
-<h1 align="center">world-taste</h1>
+**Your coding agent builds 3D worlds. This skill gives it taste.**
 
-<p align="center"><b>Your coding agent builds 3D worlds. This skill gives it taste.</b></p>
-
-<p align="center">
+<p>
   <a href="https://skills.sh/StarKnightt/world-taste"><img src="https://skills.sh/b/StarKnightt/world-taste" alt="skills.sh"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-e9b96b" alt="MIT license"></a>
   <a href="https://github.com/StarKnightt/world-taste/stargazers"><img src="https://img.shields.io/github/stars/StarKnightt/world-taste?style=flat&color=e9b96b" alt="GitHub stars"></a>
 </p>
 
-<p align="center"><i>Above: <b>The Golden Line</b>, an endless steam train ride built by Claude in Claude Code with world-taste. No images, no 3D models, all code.</i></p>
-<p align="center"><a href="https://starknightt.github.io/golden-line/"><b>Ride it live</b></a> · <a href="https://github.com/StarKnightt/golden-line"><b>See the code</b></a></p>
-
----
-
 Ask Claude Code, Cursor or Codex for a 3D world and you usually get the same thing: flat light, one green, plastic water, a camera floating in the sky.
 
 world-taste fixes that with a **process, not a list of tips**. The agent picks an art direction, collects real reference photos, builds one system at a time, then **opens the world in a real browser, screenshots it from fixed cameras and compares it with the references** before it's allowed to call anything done.
-
-<p align="center"><a href="https://buymeacoffee.com/prasenx"><img src="assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/StarKnightt"><img src="assets/support/github-sponsor.svg" alt="Sponsor on GitHub" height="44"></a></p>
 
 ## Install
 
