@@ -28,6 +28,13 @@ Works with Claude Code, Cursor, Codex, Gemini CLI, Copilot and any agent the [sk
 Copy `skills/world-taste` into your agent's skills folder, for example `~/.claude/skills/world-taste` for Claude Code, or `.cursor/skills/world-taste` in a project for Cursor.
 </details>
 
+## What it does on your machine
+
+- Markdown instructions and two small scripts you can read in a minute. No telemetry, no API keys, nothing phones home.
+- The browser check opens only your local dev server (localhost) and saves screenshots to `.world-check/`.
+- One dependency: Playwright, installed as a dev dependency in your own project.
+- Reference photos are saved to `refs/` with credits. They guide the build and never ship in it.
+
 ## Built with world-taste
 
 <table>
