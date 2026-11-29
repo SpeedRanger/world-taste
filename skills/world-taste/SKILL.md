@@ -73,7 +73,7 @@ Save them in `refs/` at the project root, and write `refs/CREDITS.md`:
 
 If you cannot download images in this environment, ask the user to drop 2 to 3 per camera into `refs/` and continue building while you wait. Do not run the visual check without references.
 
-Before building, write 5 to 10 observations from the references in plain words. These become your targets:
+Before building, write observations from the references in plain words, per shot and per system, with numbers where you can (sampled colours, brightness ratios, proportions). These become your targets. `references/observations-example.md` is the file behind The Golden Line: write yours to that standard. Short examples:
 - "Shadows are blue-purple, not grey."
 - "Far hills fade to the sky color, not to white."
 - "Grass is yellow-green at the tips, dark at the roots."

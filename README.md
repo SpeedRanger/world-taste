@@ -45,14 +45,17 @@ Or copy `skills/world-taste/` into your agent's skills folder. Works with any ag
 skills/world-taste/
 |-- SKILL.md                 the process: declare, direction, references, build order, browser check, slop list, ship
 |-- references/              loaded on demand:
-|   |-- gallery.md           two worlds built with the skill: brief, declare block, references, what the check caught
+|   |-- gallery.md           two worlds built with the skill: brief, declare block, references, what the check caught,
+|   |                        and real reference photos next to the frames they shaped
+|   |-- observations-example.md   the train's reference targets: sampled colours, ratios, proportions
 |   |-- art-directions.md    twenty looks with sun angle, sun colour, sky, fog, exposure and palette numbers
 |   |-- systems.md           tested three.js recipes: renderer, sky, terrain, water, grass, audio
 |   |-- motion.md            characters, animals and riders, and the 0.25x slow-motion test
 |   |-- check.md             how to wire the browser check and read its report
 |   `-- ship.md              recording mode, the hero start, README and asset licences
 |-- assets/
-|   `-- gallery/             frames from The Golden Line and Paper Snow, the quality bar
+|   `-- gallery/             frames from The Golden Line and Paper Snow, the quality bar;
+|                            gallery/refs/: the real photos behind them, with credits and licences
 `-- scripts/
     |-- world-check.mjs      the browser check: fixed-camera shots, measurements, flags, contact sheet
     `-- world-taste-hook.js  drop-in fixed cameras so every check takes the same shots

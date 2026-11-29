@@ -90,7 +90,25 @@ town wakes up at sunrise. [Play it](https://starknightt.github.io/paper-snow/) Â
   Round 2 found the paper grain looked like scratched ice and the sunrise was washed out. The last round: "No major
   issues... the final held frame is excellent."
 
-## 4. What both have in common
+## 4. Reference â†’ result
+
+The step that changed these builds most was the references. Here are real photos next to the frames they shaped. The
+photos are in `assets/gallery/refs/` with their credits and licences in `refs/CREDITS.md`. For the train, the full list of
+targets the agent wrote from its references, with sampled colours and proportions, is in `observations-example.md`.
+
+| Reference photo | Built frame | What the agent took from it |
+|---|---|---|
+| ![](../assets/gallery/refs/golden-line-ref-drone-side.jpg) | ![](../assets/gallery/golden-line-drone.jpg) | Side light from a low sun, ochre lit slopes against olive-brown shade, a plume over half the frame wide and two to three times as thick as the train is tall. |
+| ![](../assets/gallery/refs/golden-line-ref-viaduct.jpg) | ![](../assets/gallery/golden-line-viaduct.jpg) | The viaduct sweeping through the frame in a long curve, the train small against it, weathered masonry, dark pines with yellow birches. |
+| ![](../assets/gallery/refs/golden-line-ref-carriage.jpg) | ![](../assets/gallery/golden-line-window-seat.jpg) | Slanted window-shaped sun patches on crimson seats, glossy mahogany, a cream ceiling with a warm bounce, windows far brighter than the room. |
+| ![](../assets/gallery/refs/golden-line-ref-dusk.jpg) | ![](../assets/gallery/golden-line-dusk.jpg) | A sky that is still blue and lights every unlit surface blue, modest warm windows, the brightest point the headlamps, warm spill on the rails. |
+| ![](../assets/gallery/refs/paper-snow-ref-porch-house.jpg) | ![](../assets/gallery/paper-snow-close.jpg) | Porch house proportions, a picket fence, snow sitting on every ledge. |
+| ![](../assets/gallery/refs/paper-snow-ref-low-sun.jpg) | ![](../assets/gallery/paper-snow-sunrise.jpg) | A low winter sun on the pines and long blue shadows across the snow. |
+
+The frame never copies the photo. It takes the light, the colour relationships and the proportions, and builds its own
+world with them.
+
+## 5. What both have in common
 
 - One sun, and every shadow, glow and fog tint agrees with it.
 - A real time of day you can name from one frame.
