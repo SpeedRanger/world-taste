@@ -3,9 +3,9 @@
 Read this when: starting a world (after the brief, before the declare block), when the user gives you references,
 or when you need to know what "done" looks like.
 
-`assets/gallery/` holds frames from two worlds built with this skill and shipped in public. Both were made by an agent
-from a single written brief, both download no images, models or sound files, and both went through the browser check
-until the critic ran out of major issues. Under each one: the brief that made it, the declare block the agent wrote,
+`assets/gallery/` holds frames from two worlds built with this skill and shipped in public, and `assets/gallery/range/` six AI-generated direction frames (section 5). Both worlds were made by an agent
+from a single written brief, both download no images, models or sound files, and both went through rounds of critique
+against their references. Under each one: the brief that made it, the declare block the agent wrote,
 the references it collected, and what the check caught.
 
 They show two things:
@@ -108,7 +108,26 @@ targets the agent wrote from its references, with sampled colours and proportion
 The frame never copies the photo. It takes the light, the colour relationships and the proportions, and builds its own
 world with them.
 
-## 5. What both have in common
+## 5. Range: other places in the same look
+
+`assets/gallery/range/` holds six more frames: **AI-generated direction frames, not builds.** No agent built these
+worlds. They were made with an image model from the prompts below to show places this process can aim at beyond the
+two builds above. Use them the way you use a reference: for light, colour and composition, never as a promise of what one
+run will produce.
+
+| Frame | The prompt it came from |
+|---|---|
+| ![](../assets/gallery/range/pine-lake-sunrise.jpg) | A misty pine lake at sunrise from ground level at the shoreline: low warm sun behind thin mist, reeds and wet stones close to the camera, a wooden dock in the middle distance, pine hills fading into pale haze. |
+| ![](../assets/gallery/range/neon-street-rain.jpg) | A narrow city street after rain at night, eye level: neon in pink and teal reflected in puddles, steam from a grate close to the camera, a tram line and balconies fading into blue haze. |
+| ![](../assets/gallery/range/alpine-village-blue-hour.jpg) | A small alpine village in snow at blue hour on a snowy lane: warm lit windows, a steaming chimney, a fence with snow caps close to the camera, pine slopes and a ridge fading into blue dusk. |
+| ![](../assets/gallery/range/canyon-road-golden-hour.jpg) | A desert canyon road at golden hour from a low drone height: red sandstone with deep warm shadows, a two-lane road curving away, scrub and rocks close to the camera, far mesas in warm haze. |
+| ![](../assets/gallery/range/tropical-cove.jpg) | A tropical cove at late morning from the beach: clear turquoise shallows over sand and dark reef, palm trunks and their shadows close to the camera, a green headland fading into bright haze. |
+| ![](../assets/gallery/range/autumn-forest-path.jpg) | An autumn forest path in the morning at ground level: low sun rays through orange and gold beech leaves, fallen leaves and a mossy log close to the camera, the path curving into blue-grey mist. |
+
+Every one of them keeps the rules in section 6: one low sun, a named time of day, something close to the camera, and
+far layers fading into haze.
+
+## 6. What both have in common
 
 - One sun, and every shadow, glow and fog tint agrees with it.
 - A real time of day you can name from one frame.

@@ -55,7 +55,8 @@ skills/world-taste/
 |   `-- ship.md              recording mode, the hero start, README and asset licences
 |-- assets/
 |   `-- gallery/             frames from The Golden Line and Paper Snow, the quality bar;
-|                            gallery/refs/: the real photos behind them, with credits and licences
+|                            gallery/refs/: the real photos behind them, with credits and licences;
+|                            gallery/range/: six AI-generated direction frames of other places, clearly labelled
 `-- scripts/
     |-- world-check.mjs      the browser check: fixed-camera shots, measurements, flags, contact sheet
     `-- world-taste-hook.js  drop-in fixed cameras so every check takes the same shots
