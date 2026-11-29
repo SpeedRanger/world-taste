@@ -1,30 +1,37 @@
-# world-taste
+<p align="center">
+  <a href="https://starknightt.github.io/golden-line/"><img src="assets/showcase/golden-line.jpg" alt="The Golden Line: a steam train crossing golden fields at sunset, built entirely in three.js code with world-taste" width="100%"></a>
+</p>
 
-[![skills.sh](https://skills.sh/b/StarKnightt/world-taste)](https://skills.sh/StarKnightt/world-taste)
+<h1 align="center">world-taste</h1>
 
-**Your coding agent builds 3D worlds. This skill gives it taste.**
+<p align="center"><b>Your coding agent builds 3D worlds. This skill gives it taste.</b></p>
 
-Ask Claude Code, Cursor or Codex for a 3D world and you usually get the same thing: flat light, one green, plastic water, a camera floating in the sky. world-taste fixes that with a process, not a list of tips. The agent picks an art direction, collects real reference photos, builds one system at a time, and then **opens the world in a real browser, screenshots it from fixed cameras, and compares it with the references** before it's allowed to call anything done.
+<p align="center">
+  <a href="https://skills.sh/StarKnightt/world-taste"><img src="https://skills.sh/b/StarKnightt/world-taste" alt="skills.sh"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-e9b96b" alt="MIT license"></a>
+  <a href="https://github.com/StarKnightt/world-taste/stargazers"><img src="https://img.shields.io/github/stars/StarKnightt/world-taste?style=flat&color=e9b96b" alt="GitHub stars"></a>
+</p>
 
-<p align="center"><img src="assets/before-after.png" alt="Round 1: grass growing underwater, milky water and wave stripes. Round 2 after the browser check: grass stops at the shore, see-through shallows, no stripes." width="100%"></p>
+<p align="center"><i>Above: <b>The Golden Line</b>, an endless steam train ride built by Claude in Claude Code with world-taste. No images, no 3D models, all code.</i></p>
+<p align="center"><a href="https://starknightt.github.io/golden-line/"><b>Ride it live</b></a> · <a href="https://github.com/StarKnightt/golden-line"><b>See the code</b></a></p>
 
-<p align="center"><sub>Caught by the browser check while building this repo: round 1 had grass growing underwater, milky water and stripy waves. Round 2 fixed all three.</sub></p>
+---
+
+Ask Claude Code, Cursor or Codex for a 3D world and you usually get the same thing: flat light, one green, plastic water, a camera floating in the sky.
+
+world-taste fixes that with a **process, not a list of tips**. The agent picks an art direction, collects real reference photos, builds one system at a time, then **opens the world in a real browser, screenshots it from fixed cameras and compares it with the references** before it's allowed to call anything done.
 
 <p align="center"><a href="https://buymeacoffee.com/prasenx"><img src="assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/StarKnightt"><img src="assets/support/github-sponsor.svg" alt="Sponsor on GitHub" height="44"></a></p>
 
 ## Install
 
-One command, for every agent. The [skills CLI](https://github.com/vercel-labs/skills) finds the agents you have (Claude Code, Cursor, Codex, Gemini CLI, Copilot and more) and installs the skill where each one looks.
-
 ```bash
 npx skills add StarKnightt/world-taste
 ```
 
-Then ask for a world:
+Works with Claude Code, Cursor, Codex, Gemini CLI, Copilot and any agent the [skills CLI](https://github.com/vercel-labs/skills) supports. Then just ask for a world:
 
 > build a walkable misty pine valley at sunrise
-
-The skill takes over from there.
 
 <details>
 <summary>Manual install</summary>
@@ -32,14 +39,35 @@ The skill takes over from there.
 Copy `skills/world-taste` into your agent's skills folder, for example `~/.claude/skills/world-taste` for Claude Code, or `.cursor/skills/world-taste` in a project for Cursor.
 </details>
 
-## What happens when it runs
+## Built with world-taste
 
-1. **Declare.** The agent writes down the place, the time of day, the one hero shot people will remember, the art direction and three dials: `REALISM`, `DENSITY`, `LIFE`.
-2. **Art direction.** It picks one of [20 directions](skills/world-taste/references/art-directions.md) (golden hour coast, misty pine valley, summer festival at dusk, neon street after rain...). Each one comes with real numbers: sun angle, sun color, fog, exposure, palette, and the one detail that sells the look.
-3. **References.** It collects 4 to 6 real photos of that kind of place, saves them in `refs/` with credits, and writes down what it sees in them ("shadows are blue, not grey").
-4. **Build in order.** Terrain, sky and light, water, grass, trees, props, characters, audio, one system at a time, from [tested recipes](skills/world-taste/references/systems.md).
-5. **Browser check.** After every system it runs `world-check`, which opens the world in Chromium, takes the same shots every time, measures them, and lays them next to the references. The agent fixes the biggest difference and runs it again. Two rounds per system, then it moves on or changes approach.
-6. **Ship.** `?hud=0` recording mode, a hero spawn, README and credits.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://starknightt.github.io/golden-line/"><img src="assets/showcase/golden-line-window.jpg" alt="The Golden Line: window seat in the dining car"></a>
+      <p><b>The Golden Line</b></p>
+      <p>Endless cinematic train ride: dining car, steam, viaducts, tunnels, golden hour to dusk.</p>
+      <p><a href="https://starknightt.github.io/golden-line/">Live</a> · <a href="https://github.com/StarKnightt/golden-line">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://starknightt.github.io/paper-snow/"><img src="assets/showcase/paper-snow.jpg" alt="Paper Snow: a kid next to a snowman in a papercraft winter town"></a>
+      <p><b>Paper Snow</b></p>
+      <p>Papercraft winter town where you build a snowman. One HTML file.</p>
+      <p><a href="https://starknightt.github.io/paper-snow/">Live</a> · <a href="https://github.com/StarKnightt/paper-snow">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+Built something with it? Open a PR and add it here.
+
+## How it works
+
+1. **Declare.** The agent writes down the place, the time of day, the one hero shot people will remember, and three dials: `REALISM`, `DENSITY`, `LIFE`.
+2. **Pick a look.** One of [20 art directions](skills/world-taste/references/art-directions.md), each with real numbers: sun angle, sun color, fog, exposure, palette, and the one detail that sells it.
+3. **Collect references.** 4 to 6 real photos of that kind of place, saved in `refs/` with credits, plus notes on what they show ("shadows are blue, not grey"). They guide the build and never ship in it.
+4. **Build in order.** Terrain, sky and light, water, grass, trees, props, characters, audio. One system at a time, from [tested recipes](skills/world-taste/references/systems.md).
+5. **Check in a real browser.** After every system, `world-check` takes the same shots, measures them and lays them next to the references. The agent fixes the biggest gap and checks again: two rounds per system, then it moves on or changes approach.
+6. **Ship.** A `?hud=0` recording mode, a hero spawn, README and credits.
 
 It isn't done until there's proof: the final contact sheet, the hero shot next to its reference, and a slow-motion strip if anything moves.
 
@@ -51,17 +79,21 @@ It isn't done until there's proof: the final contact sheet, the hero shot next t
 node skills/world-taste/scripts/world-check.mjs --url http://localhost:5173
 ```
 
-One script, one dependency (Playwright). It flags the things that make AI 3D look broken:
+One script, one dependency (Playwright). It flags what makes AI 3D look broken:
 
-- blank frames, crashes and missing assets
-- the camera under the terrain, or empty ground under the camera
-- flat lighting, blown-out whites, crushed blacks
-- one uniform green across every plant
-- oversaturation, and anything far brighter, darker or flatter than your references
-- rendering below full resolution
-- animation that freezes or falls apart at 0.25x speed
+| Catches | |
+|---|---|
+| Broken renders | blank frames, crashes, missing assets, rendering below full resolution |
+| Bad cameras | camera under the terrain, empty ground under the camera |
+| Bad light | flat lighting, blown-out whites, crushed blacks |
+| Slop | one uniform green on every plant, oversaturation, far off from the references |
+| Bad motion | animation that freezes or falls apart at 0.25x speed |
 
-The numbers catch broken renders. The contact sheet lets the agent's eyes catch the slop: wrong shadow color, plastic water, bad scale. More in [check.md](skills/world-taste/references/check.md).
+The numbers catch broken renders. The contact sheet lets the agent's eyes catch the rest: wrong shadow color, plastic water, bad scale. More in [check.md](skills/world-taste/references/check.md).
+
+<p align="center"><img src="assets/before-after.png" alt="Round 1: grass growing underwater, milky water and wave stripes. Round 2 after the browser check: grass stops at the shore, see-through shallows, no stripes." width="100%"></p>
+
+<p align="center"><i>A real catch while building this repo: round 1 had grass growing underwater, milky water and stripy waves. The browser check flagged all three and round 2 fixed them.</i></p>
 
 ## The dials
 
@@ -92,11 +124,9 @@ examples/meadow-lake/        a small world built from the recipes
 
 Try the example: `npx serve examples/meadow-lake`, then open `/?cam=shore`.
 
-<p align="center"><img src="assets/meadow-lake.png" alt="Meadow lake example: tall wind-blown grass at the edge of a lake under a soft blue sky" width="100%"></p>
+## Where the rules come from
 
-## Where this comes from
-
-Twenty-plus browser worlds shipped in public: a Ghibli-style cycling road, a seaside boat ride, a fishing river, a tropical island, a summer festival, a horse ride through a mountain valley, and more. Most rules in the slop list are mistakes that made it into one of them first.
+Twenty-plus browser worlds shipped in public before this skill existed: a [Ghibli-style cycling road](https://starknightt.github.io/summer-cycle/), a [seaside boat ride](https://starknightt.github.io/bay-ride/), a [fishing river](https://starknightt.github.io/river-morning/), a [tropical island](https://starknightt.github.io/island/), a [summer festival](https://starknightt.github.io/summer-festival/), a [valley horse ride](https://starknightt.github.io/valley-ride/) and more. Most rules in the slop list are mistakes that made it into one of them first.
 
 ## Credits
 
@@ -107,6 +137,6 @@ Twenty-plus browser worlds shipped in public: a Ghibli-style cycling road, a sea
 MIT licensed. Issues and pull requests welcome, especially new art directions with real reference photos.
 
 <p align="center">
-  <a href="https://buymeacoffee.com/prasenx"><img src="assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>&nbsp;&nbsp;
-  <a href="https://github.com/sponsors/StarKnightt"><img src="assets/support/github-sponsor.svg" alt="Sponsor on GitHub" height="44"></a>
+  <a href="https://buymeacoffee.com/prasenx"><img src="assets/support/bmc-button.png" alt="Buy me a coffee" height="40"></a>&nbsp;&nbsp;
+  <a href="https://github.com/sponsors/StarKnightt"><img src="assets/support/github-sponsor.svg" alt="Sponsor on GitHub" height="40"></a>
 </p>
